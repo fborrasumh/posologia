@@ -1,0 +1,80 @@
+{
+  "slug": "posologia",
+  "name": "PosologIA",
+  "tagline": "Laboratorio de pacientes virtuales para aprender farmacocinética poblacional",
+  "description": "Laboratorio docente de farmacocinética poblacional: leer un modelo, simular pautas, ajustar por Bayes, decidir la dosis, validar y PKPD, con pacientes virtuales.",
+  "eyebrow": "Análisis Farmacocinético y Farmacodinámico II · Universidad Miguel Hernández de Elche",
+  "h1": "Del modelo publicado a la dosis, *con pacientes que responden*",
+  "lede": "Lee un modelo poblacional, simula pautas, ajusta por Bayes con los niveles del paciente, decide la dosis y descubre si acertaste. Todos los cálculos los hace el código, sin clave de IA. Fármacos y pacientes ficticios: no sirve para dosificar a personas.",
+  "logo_icon": "gota",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "i18n": {
+    "en": {
+      "title": "PosologIA · A virtual patient lab for learning population pharmacokinetics",
+      "eyebrow": "Pharmacokinetic and Pharmacodynamic Analysis II · Miguel Hernández University of Elche",
+      "h1": "From the published model to the dose, *with patients who respond*",
+      "lede": "Read a population model, simulate regimens, fit the patient’s levels by Bayes, choose the dose and find out whether you were right. Every calculation is done by code, with no AI key. Drugs and patients are fictitious: it must not be used to dose people."
+    },
+    "pt": {
+      "title": "PosologIA · Laboratório de doentes virtuais para aprender farmacocinética populacional",
+      "eyebrow": "Análise Farmacocinética e Farmacodinâmica II · Universidade Miguel Hernández de Elche",
+      "h1": "Do modelo publicado à dose, *com doentes que respondem*",
+      "lede": "Leia um modelo populacional, simule regimes, ajuste por Bayes com os níveis do doente, decida a dose e descubra se acertou. Todos os cálculos são feitos pelo código, sem chave de IA. Fármacos e doentes fictícios: não serve para dosear pessoas."
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Amelia Ramón López",
+      "orcid": "0000-0002-2848-4743",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "José Ricardo Nalda Molina",
+      "orcid": "0000-0001-7183-6372",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "given": "José Ricardo",
+      "family": "Nalda Molina"
+    }
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "i18n.js",
+    "nucleo.js",
+    "rscript.js",
+    "graficas.js",
+    "ui1.js",
+    "ui2.js"
+  ],
+  "catalog": {
+    "cat": "doc",
+    "icon": "ti-droplet",
+    "sub_es": "Farmacocinética clínica · Máster",
+    "desc_es": "Laboratorio de pacientes virtuales: leer un modelo poblacional, simular pautas, ajustar por Bayes, decidir la dosis, validar y PKPD. Cálculo determinista contrastado con R; tutor de IA opcional.",
+    "sub_en": "Clinical pharmacokinetics · Master’s",
+    "desc_en": "Virtual patient lab: read a population model, simulate regimens, fit by Bayes, choose the dose, validate and PKPD. Deterministic calculations checked against R; optional AI tutor.",
+    "tit_es": "Máster Universitario en Farmacocinética Clínica e Individualización Posológica",
+    "comp_es": "Modelización poblacional · Ajuste bayesiano · Individualización posológica",
+    "tit_en": "Master’s in Clinical Pharmacokinetics and Dose Individualisation",
+    "comp_en": "Population modelling · Bayesian fitting · Dose individualisation"
+  }
+}
