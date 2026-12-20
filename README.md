@@ -1,5 +1,7 @@
 # PosologIA
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25305671.svg)](https://doi.org/10.5281/zenodo.25305671)
+
 Laboratorio de pacientes virtuales para aprender farmacocinética poblacional. Aplicación web de un solo fichero para la asignatura 8780, Análisis Farmacocinético y Farmacodinámico II (Máster Universitario en Farmacocinética Clínica e Individualización Posológica, UMH).
 
 > **Uso docente.** Los fármacos, los modelos y los pacientes son ficticios. No sirve para dosificar a personas.
